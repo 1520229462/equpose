@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends:_legacy:_backend"
+
+[project]
+name = "equpose"
+version = "0.1.0"
+description = "SE(3)-equivariant 3D human pose estimation with Point Transformer"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+where = ["."]

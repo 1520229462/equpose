@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Training artifacts
+log/
+model_pth/
+runs/
+sweep_logs/
+*.log
+
+# Checkpoints
+*.pth
+latest_ev2_checkpoint.pth
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
